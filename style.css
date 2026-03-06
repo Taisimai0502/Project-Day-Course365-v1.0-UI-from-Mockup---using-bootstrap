@@ -1,0 +1,24 @@
+.course-card .card-img-top {
+    height: 150px; /* Chiều cao cố định cho ảnh */
+    object-fit: cover; /* Đảm bảo ảnh che phủ hết khu vực */
+}
+
+/* Thêm hiệu ứng hover nhẹ */
+.course-card {
+    transition: transform 0.3s ease;
+}
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Định vị thẻ tag trên ảnh */
+.card-img-container {
+    overflow: hidden; /* Quan trọng để tag không bị tràn */
+}
+.course-tags {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 10;
+}
